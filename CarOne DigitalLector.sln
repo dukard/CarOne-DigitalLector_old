@@ -1,0 +1,31 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.10.35004.147
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "CarOne DigitalLector", "CarOne DigitalLector\CarOne DigitalLector.csproj", "{0E4DAF6E-FBC8-4E16-9627-DBCC22EB0709}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Solution Items", "Solution Items", "{6CB69E4E-0B33-444B-A0BD-5A8AC62C7CAD}"
+	ProjectSection(SolutionItems) = preProject
+		CarOne DigitalLector\archivos\giphy.gif = CarOne DigitalLector\archivos\giphy.gif
+		CarOne DigitalLector\archivos\waiting01.html = CarOne DigitalLector\archivos\waiting01.html
+	EndProjectSection
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{0E4DAF6E-FBC8-4E16-9627-DBCC22EB0709}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{0E4DAF6E-FBC8-4E16-9627-DBCC22EB0709}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{0E4DAF6E-FBC8-4E16-9627-DBCC22EB0709}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{0E4DAF6E-FBC8-4E16-9627-DBCC22EB0709}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {AD3B23AD-C57D-4172-B658-4A94BEEF39B7}
+	EndGlobalSection
+EndGlobal
